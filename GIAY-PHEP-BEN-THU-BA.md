@@ -1,0 +1,38 @@
+# Phần mềm và dữ liệu của bên thứ ba trong XCut
+
+Bản đầy đủ, kèm nguyên văn từng giấy phép, nằm trong thư mục `giay-phep` của XCut sau khi cài. Nguồn từng file nhạc, tiếng động, nhãn dán nằm trong `NGUON.txt` của mỗi gói thư viện.
+
+## Chương trình và thư viện
+
+| Thành phần | Giấy phép | Mã nguồn |
+| --- | --- | --- |
+| FFmpeg 8.1, bản dựng của BtbN, không có phần GPL. Là file rời, thay bằng bản tự dựng được | LGPL-3.0 | [FFmpeg](https://github.com/FFmpeg/FFmpeg), [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) |
+| X-Dubbing (`xcut-long-tieng.exe`), có espeak-ng 1.52.0. Là chương trình chạy riêng | GPL-3.0 trở lên | File `X-Dubbing-cho-XCut-V…-Source.zip` trong mỗi [bản phát hành](https://github.com/namdinhgroups1-boop/XCut-Download/releases) |
+| GPUI 0.3.0, có bản vá | Apache-2.0 | [zed](https://github.com/zed-industries/zed) |
+| ONNX Runtime 1.24.4 | MIT | [onnxruntime](https://github.com/microsoft/onnxruntime) |
+| DirectML, thư viện chạy của Visual C++ | Điều khoản phân phối lại của Microsoft | |
+| Biểu tượng Lucide | ISC | [lucide](https://github.com/lucide-icons/lucide) |
+| Các thư viện Rust | MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, CDLA-Permissive-2.0 và tương đương | Danh sách trong `THU-VIEN-RUST.txt` |
+
+## Mô hình AI
+
+| Mô hình | Giấy phép |
+| --- | --- |
+| Tách nhạc hai dòng: UVR-MDX-NET-Inst_HQ_3 | MIT |
+| Tách nhạc ba dòng: BandIt v2 của Watcharasupat, Wu, Orife; đã đổi sang ONNX và 16 bit | CC BY-SA 4.0 |
+| Đọc chữ: PP-OCRv6 của PaddlePaddle | Apache-2.0 |
+| Đọc chữ tiếng Việt: AsterNet 1.0 | MIT |
+| Tìm tiếng nói: Silero VAD | MIT |
+| Tìm khuôn mặt: YuNet của OpenCV Zoo | MIT |
+| Năm giọng đọc: piper-pgl-v4 của CakeByVPBank | MIT |
+| Giọng VAIS: Piper, học từ bộ tiếng VAIS1000 | MIT, dữ liệu CC BY 4.0 |
+
+## Thư viện nội dung
+
+| Gói | Giấy phép |
+| --- | --- |
+| Nhãn dán và GIF từ Noto Emoji | Apache-2.0 |
+| Nhãn dán 3D từ Fluent Emoji | MIT |
+| Phông chữ từ Google Fonts | SIL Open Font License 1.1 |
+| Tiếng động từ Freesound (FSD50K), nhạc và tiếng từ OpenGameArt, chất liệu từ Poly Haven | CC0 1.0 |
+| Âm thanh, mẫu, bộ lọc do XCut tự làm | Dùng tự do trong phim làm bằng XCut |
