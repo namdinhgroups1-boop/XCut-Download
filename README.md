@@ -1,6 +1,15 @@
 # XCut
 
-Phần mềm dựng phim cho Windows bằng tiếng Việt: cắt ghép, phụ đề, dịch, lồng tiếng và xuất phim trong một chương trình.
+Phần mềm dựng phim cho Windows bằng tiếng Việt: cắt ghép, phụ đề, dịch, lồng tiếng và xuất phim siêu mượt, siêu nhanh trong một chương trình.
+<img width="1919" height="1044" alt="1" src="https://github.com/user-attachments/assets/955dc09d-8712-4559-9540-bf6c5bd636db" />
+<img width="1919" height="1045" alt="2" src="https://github.com/user-attachments/assets/bf513e7b-fe3d-4b7e-9e7e-04295b2db547" />
+<img width="1919" height="1044" alt="3" src="https://github.com/user-attachments/assets/0f4cf05e-5543-4115-a661-cc9683394749" />
+
+
+https://github.com/user-attachments/assets/532836b2-c570-4b96-992c-25522c6f902b
+
+
+
 
 ## Tải về
 
