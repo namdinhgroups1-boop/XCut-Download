@@ -26,6 +26,10 @@ Bản đầy đủ, kèm nguyên văn từng giấy phép, nằm trong thư mụ
 | Tìm khuôn mặt: YuNet của OpenCV Zoo | MIT |
 | Năm giọng đọc: piper-pgl-v4 của CakeByVPBank | MIT |
 | Giọng VAIS: Piper, học từ bộ tiếng VAIS1000 | MIT, dữ liệu CC BY 4.0 |
+| 25 giọng VieNeu-TTS v3 Turbo, Copyright 2025-2026 Pham Nguyen Ngoc Bao; tải ở lần dùng đầu | Apache-2.0 |
+| Bộ giải mã âm thanh MOSS-Audio-Tokenizer-Nano của OpenMOSS-Team; tải ở lần dùng đầu | Apache-2.0 |
+| Đổi chữ Việt thành âm: sea-g2p 0.13.1 | Apache-2.0 |
+| Tám ảnh mẫu của bộ lọc, hiệu ứng, chuyển cảnh: Wikimedia Commons, bộ PD12M của Spawning | CC0 |
 
 ## Thư viện nội dung
 
