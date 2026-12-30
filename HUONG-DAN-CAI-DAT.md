@@ -22,8 +22,8 @@ Vẫn cần mạng một lần để đăng nhập.
 
 ## Cập nhật
 
-- **Bản cài đặt:** XCut tự báo khi có bản mới, hoặc chọn **Trợ giúp > Kiểm tra bản mới**. Bấm **Tải và cài**. Dự án và cài đặt giữ nguyên.
-- **Bản Portable:** tải bản mới rồi giải nén thay thư mục cũ. Dự án nằm trong `Video\XCut`, không nằm trong thư mục này.
+- **Bản cài đặt:** khi mở mà có bản mới, XCut tự tải, cài rồi mở lại, bạn không phải bấm gì. Bấm **Để lần sau** nếu đang vội. Tự hỏi thì chọn **Trợ giúp > Kiểm tra bản mới**. Dự án và cài đặt giữ nguyên. Bản 2.0.3 trở về trước còn phải bấm **Tải và cài** một lần.
+- **Bản Portable:** từ V2.0.4 cũng tự cập nhật ngay trong thư mục của nó. Bản cũ hơn thì tải bản mới rồi giải nén thay thư mục cũ. Dự án nằm trong `Video\XCut`, không nằm trong thư mục này.
 
 ## Gỡ cài đặt
 

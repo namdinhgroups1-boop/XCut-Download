@@ -2,15 +2,6 @@
 
 Phần mềm dựng phim cho Windows bằng tiếng Việt: cắt ghép, phụ đề, dịch, lồng tiếng và xuất phim trong một chương trình.
 
-
-https://github.com/user-attachments/assets/26ca95af-f9ba-4dde-a31c-c0c56ba1b39a
-
-<img width="1919" height="1043" alt="Screenshot 2026-12-29 185948" src="https://github.com/user-attachments/assets/ce8dad55-3edf-4008-91d0-ebec72afca5f" />
-<img width="548" height="385" alt="Screenshot 2026-12-29 190026" src="https://github.com/user-attachments/assets/d70fd6e5-cc0c-4993-be64-2568bcf8bb2c" />
-<img width="1919" height="1045" alt="2" src="https://github.com/user-attachments/assets/e24f33d7-f0c7-4207-83b7-0b4bfca13ac7" />
-
-
-
 ## Tải về
 
 | Bản | Dành cho | Tải |
@@ -21,7 +12,6 @@ https://github.com/user-attachments/assets/26ca95af-f9ba-4dde-a31c-c0c56ba1b39a
 Hai đường dẫn trên luôn là bản mới nhất. Mọi bản đã phát hành: [Releases](https://github.com/namdinhgroups1-boop/XCut-Download/releases). Cách cài từng bước: [hướng dẫn cài đặt](HUONG-DAN-CAI-DAT.md).
 
 ## Làm được gì
-<img width="1672" height="941" alt="Quảng cáo 1" src="https://github.com/user-attachments/assets/2e21c392-7255-4968-9247-50660ff1ed1c" />
 
 - **Dựng phim** trên timeline nhiều hàng: cắt, ghép, đổi tốc độ, điểm khóa, chuyển cảnh, hiệu ứng, bộ lọc, làm đẹp khuôn mặt.
 - **Phụ đề**: quét chữ có sẵn trên hình, nhập và xuất SRT, dịch sang tiếng Việt theo thể loại phim và cách xưng hô.
@@ -42,7 +32,7 @@ Cần tài khoản XCut (đăng nhập bằng Google). Một số tính năng c�
 
 ## Tự cập nhật
 
-XCut tự hỏi bản mới khi mở. Bạn bấm **Tải và cài**, XCut tải bộ cài, kiểm chữ ký của người phát hành rồi mới chạy. File bị sửa dù một byte cũng không được cài.
+XCut tự hỏi bản mới khi mở. Có bản mới thì XCut tự tải bộ cài, kiểm chữ ký của người phát hành, cài rồi mở lại. File bị sửa dù một byte cũng không được cài.
 
 ## Kiểm tra file tải về
 

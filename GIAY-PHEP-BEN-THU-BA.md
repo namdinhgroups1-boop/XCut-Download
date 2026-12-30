@@ -12,6 +12,7 @@ Bản đầy đủ, kèm nguyên văn từng giấy phép, nằm trong thư mụ
 | ONNX Runtime 1.24.4 | MIT | [onnxruntime](https://github.com/microsoft/onnxruntime) |
 | DirectML, thư viện chạy của Visual C++ | Điều khoản phân phối lại của Microsoft | |
 | Biểu tượng Lucide | ISC | [lucide](https://github.com/lucide-icons/lucide) |
+| Biểu tượng của Chú thích: Phosphor Icons, Tabler Icons | MIT | [phosphor](https://github.com/phosphor-icons/core), [tabler](https://github.com/tabler/tabler-icons) |
 | Các thư viện Rust | MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, CDLA-Permissive-2.0 và tương đương | Danh sách trong `THU-VIEN-RUST.txt` |
 
 ## Mô hình AI

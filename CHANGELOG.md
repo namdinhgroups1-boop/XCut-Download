@@ -2,6 +2,33 @@
 
 Bản mới nhất ở trên cùng. Mỗi bản cập nhật tăng 0.0.1.
 
+## V2.0.5 (30/12/2026)
+
+- Con trỏ phát chạy mượt, không nhấp nháy. Đồng hồ ở khung xem trước và timeline có 2 số lẻ sau giây.
+- Timeline: các hàng sát nhau hơn 30%, chỗ cắt có khe nhỏ, đoạn bo tròn hơn, lưới trùng vạch thước, nút nét mảnh.
+- Kéo đoạn lên chỉ bắt vào hàng có sẵn; kéo xuống khe mới mở hàng. Kéo không còn giật.
+- Bảng Auto của thẻ Phụ đề đủ sáu bước như Auto phim. Cả hai bảng có thêm Chia file ở Bước 6.
+- Các bước đang chạy lấp đầy dần thay cho nhấp nháy.
+- Văn bản, phụ đề, chú thích: Enter xuống dòng, bấm đúp vào chữ trên hình để sửa tại chỗ.
+- Hoạt ảnh: 54 kiểu vào và ra, 20 kiểu lặp suốt đoạn, rê chuột là chạy thử, áp dụng cho cả hàng.
+- Âm thanh: 48 kiểu tiếng (đổi giọng, làm đẹp tiếng, thiết bị, không gian, biến dạng) và bộ chỉnh cao độ, chất giọng, cân bằng âm, lọc ồn, đều tiếng, bóp méo, vang, dội, trái phải.
+
+## V2.0.4 (29/12/2026)
+
+- Xuất chia tập: theo số lượng, thời lượng hoặc dung lượng mỗi tập. Bấm mũi tên cạnh nút Xuất. Các tập nằm trong thư mục mang tên phim, đánh số sẵn.
+- Chú thích (watermark): thẻ mới cạnh Nhãn dán, 58 mẫu, 192 biểu tượng, nạp logo riêng, tự thiết kế khung và màu, đi vòng quanh khung hình hoặc lặp kín khung hình.
+- Màu RGB (cầu vồng) ở các chỗ chọn màu, có kiểu và độ co dãn.
+- Đánh dấu (M) hình giọt nước: kéo được, ghi chú, đổi màu, đổi hình dáng; hiện cả trên thanh tua mới của khung xem trước.
+- Khung xem trước tách ra thành cửa sổ riêng, kéo sang màn hình khác được. Mặc định xem ở mức Cao. Tỷ lệ khung hình có Tự động theo video gốc.
+- Timeline: kẻ lưới, con trỏ phát mảnh đổi được màu và kiểu, tên trên mọi dòng, xóa nhiều hàng một lúc, kéo cao lên sát phía trên.
+- Mọi cửa sổ con đổi cỡ, dời chỗ được và nhớ lần cuối. Nút cuộn mảnh, chỉ phồng ở chỗ con trỏ.
+- Thẻ Phụ đề: nút co dãn mượt, thùng rác xóa câu đã chọn, bước đang chạy thì nhấp nháy.
+- Đang xuất mà máy tắt ngang thì không mất công: xuất lại cùng tên, cùng thiết lập là làm tiếp từ gần chỗ dừng (MP4, MOV).
+- Mức tải khi xuất trong Cài đặt: Tự động theo sức máy, Nhanh nhất, Nhẹ máy. Mức Tự động bớt việc khi máy yếu, ít RAM hay card nóng.
+- Tự cập nhật: mở XCut mà có bản mới thì XCut tự tải, cài rồi mở lại, có thanh phần trăm. Bản Portable cũng vậy. Đang dựng phim thì để lần mở sau. Từ bản cũ lên bản này còn phải bấm **Tải và cài** một lần.
+- Bản được đánh dấu bắt buộc thì phải cập nhật mới dùng tiếp. Không có mạng thì vẫn vào được, phim đang dựng dở vẫn xuất được.
+- Nhật ký xuất ghi mỗi 30 giây: tiến độ, nhiệt độ card, RAM, ổ đĩa. Máy khởi động lại giữa chừng thì lần mở sau XCut báo rõ.
+
 ## V2.0.3 (29/12/2026)
 
 - Auto phim có Bước 6 Xuất file: chọn mẫu phụ đề, kéo chỗ đặt phụ đề ngay trên hình, độ lớn từng loại tiếng, chế độ xuất. Chọn một lần, dùng cho cả danh sách.
