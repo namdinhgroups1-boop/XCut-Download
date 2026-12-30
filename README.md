@@ -1,6 +1,14 @@
 # XCut
 
 Phần mềm dựng phim cho Windows bằng tiếng Việt: cắt ghép, phụ đề, dịch, lồng tiếng và xuất phim trong một chương trình.
+<img width="1919" height="1043" alt="Screenshot 2026-12-30 203852" src="https://github.com/user-attachments/assets/b4f920fd-f828-4bfb-937e-a940764153b1" />
+<img width="1045" height="632" alt="Screenshot 2026-12-30 203910" src="https://github.com/user-attachments/assets/5bf37d4a-6d18-4d9c-b007-892d57e92576" />
+<img width="862" height="434" alt="Screenshot 2026-12-30 204143" src="https://github.com/user-attachments/assets/86231091-9e8a-4f57-8093-737635fe69ac" />
+<img width="1919" height="1043" alt="Screenshot 2026-12-30 204339" src="https://github.com/user-attachments/assets/516b3ff3-7608-4e03-9cce-3a488a14d97d" />
+<img width="394" height="603" alt="Screenshot 2026-12-30 204410" src="https://github.com/user-attachments/assets/33aec46d-250d-40f6-beb9-fd85beb130f6" />
+<img width="1896" height="989" alt="Screenshot 2026-12-30 204442" src="https://github.com/user-attachments/assets/f5372cab-7909-46a4-8cb6-b35fde85d7de" />
+<img width="1919" height="1045" alt="Screenshot 2026-12-30 204609" src="https://github.com/user-attachments/assets/b71b2a37-0eaa-4936-9719-a4cca2ed59b5" />
+<img width="1919" height="1044" alt="Screenshot 2026-12-30 203800" src="https://github.com/user-attachments/assets/63230858-2a42-46fd-980a-472e41722747" />
 
 ## Tải về
 
