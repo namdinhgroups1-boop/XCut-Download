@@ -7,13 +7,15 @@ Bản đầy đủ, kèm nguyên văn từng giấy phép, nằm trong thư mụ
 | Thành phần | Giấy phép | Mã nguồn |
 | --- | --- | --- |
 | FFmpeg 8.1, bản dựng của BtbN, không có phần GPL. Là file rời, thay bằng bản tự dựng được | LGPL-3.0 | [FFmpeg](https://github.com/FFmpeg/FFmpeg), [FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) |
+| FFmpeg 8.1.4 trên macOS, XCut tự dựng từ mã gốc, không có phần GPL. Là file rời trong `Contents/Frameworks` | LGPL-2.1 trở lên | [FFmpeg n8.1.4](https://github.com/FFmpeg/FFmpeg/tree/n8.1.4) |
+| dav1d 1.5.5, LAME 3.100, nằm trong FFmpeg của bản macOS | BSD-2-Clause, LGPL-2.0 | [dav1d](https://github.com/videolan/dav1d/tree/1.5.5), [LAME](https://lame.sourceforge.io) |
 | X-Dubbing (`xcut-long-tieng.exe`), có espeak-ng 1.52.0. Là chương trình chạy riêng | GPL-3.0 trở lên | File `X-Dubbing-cho-XCut-V…-Source.zip` trong mỗi [bản phát hành](https://github.com/namdinhgroups1-boop/XCut-Download/releases) |
 | GPUI 0.3.0, có bản vá | Apache-2.0 | [zed](https://github.com/zed-industries/zed) |
 | ONNX Runtime 1.24.4 | MIT | [onnxruntime](https://github.com/microsoft/onnxruntime) |
 | DirectML, thư viện chạy của Visual C++ | Điều khoản phân phối lại của Microsoft | |
 | Biểu tượng Lucide | ISC | [lucide](https://github.com/lucide-icons/lucide) |
 | Biểu tượng của Chú thích: Phosphor Icons, Tabler Icons | MIT | [phosphor](https://github.com/phosphor-icons/core), [tabler](https://github.com/tabler/tabler-icons) |
-| Các thư viện Rust | MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, CDLA-Permissive-2.0 và tương đương | Danh sách trong `THU-VIEN-RUST.txt` |
+| Các thư viện Rust | MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, CDLA-Permissive-2.0 và tương đương; bản macOS có thêm `option-ext` theo MPL-2.0, dùng nguyên bản | Danh sách trong `THU-VIEN-RUST.txt` |
 
 ## Mô hình AI
 

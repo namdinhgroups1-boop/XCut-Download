@@ -2,6 +2,14 @@
 
 Bản mới nhất ở trên cùng. Mỗi bản cập nhật tăng 0.0.1.
 
+## V2.0.6 (31/12/2026)
+
+- Có bản cho **macOS**: máy Mac chip Apple, macOS 14 trở lên. Đủ dựng phim, phụ đề, dịch, lồng tiếng, tách nhạc; xuất phim bằng bộ mã hóa trong chip Apple; tự cập nhật như bản Windows.
+- Biểu tượng, logo, nút và menu chuột phải vẽ lại bằng nét mảnh, nằm đúng điểm ảnh của màn hình nên nét ở mọi mức phóng của Windows.
+- Khung xem trước: nút chạy trượt đều theo màn hình thay vì nhảy theo khung phim; hình được vẽ đúng cỡ điểm ảnh nên nét hơn; khung kế tiếp chuẩn bị sẵn nên ít bị khựng.
+- Mẫu mới theo phong cách hiện đại: 49 hiệu ứng (khung nền chuyển màu, kính mờ, viền neon, rò sáng, bokeh, tia sáng, tim bay, pháo giấy...), 42 bộ lọc, 34 chuyển cảnh, 35 chú thích.
+- Màu chuyển hai sắc: chọn nhanh trong 11 cặp màu có sẵn cho chữ, nền, viền.
+
 ## V2.0.5 (30/12/2026)
 
 - Con trỏ phát chạy mượt, không nhấp nháy. Đồng hồ ở khung xem trước và timeline có 2 số lẻ sau giây.
