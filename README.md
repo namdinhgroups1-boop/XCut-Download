@@ -1,7 +1,7 @@
 # XCut
 
 Phần mềm dựng phim cho Windows và macOS bằng tiếng Việt: cắt ghép, phụ đề, dịch, lồng tiếng và xuất phim trong một chương trình.
-<img width="1672" height="941" alt="XCut-Banner-10x" src="https://github.com/user-attachments/assets/63864680-8889-442e-be84-6ba8a55ca188" />
+<img width="1672" height="941" alt="Quảng cáo 1" src="https://github.com/user-attachments/assets/42446e88-256f-49bf-adc3-bde09bad94b8" />
 <img width="1919" height="1043" alt="Screenshot 2026-12-30 204339" src="https://github.com/user-attachments/assets/63d2f8c4-f2fc-4ace-954a-86021895db7c" />
 <img width="862" height="434" alt="Screenshot 2026-12-30 204143" src="https://github.com/user-attachments/assets/4f5ded12-9422-4d5f-98a8-dd31bc298014" />
 <img width="1919" height="1043" alt="Screenshot 2026-12-30 203852" src="https://github.com/user-attachments/assets/c38ea2b0-878b-42ab-bf5d-e5b92989cd0f" />
